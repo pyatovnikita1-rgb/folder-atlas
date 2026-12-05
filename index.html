@@ -4,12 +4,74 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F7F3EA">
-  <meta data-i18n="description" data-i18n-attr="content" name="description" content="Folder Atlas — локальный анализатор диска для Mac. Папки и файлы в дереве и на наглядной карте. Найдите, что занимает место, и откройте нужное в Finder.">
-  <title data-i18n="title">Folder Atlas — поймите, чем занят диск вашего Mac</title>
+  <meta data-i18n="description" data-i18n-attr="content" name="description" content="На Mac заканчивается место? Folder Atlas — локальный анализатор диска macOS: найдите большие файлы и папки на карте, откройте их в Finder и разберите результат с Codex. Без автоматического удаления.">
+  <title data-i18n="title">Folder Atlas — анализатор диска Mac и поиск больших файлов</title>
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://pyatovnikita1-rgb.github.io/folder-atlas/">
+  <link rel="alternate" hreflang="ru" href="https://pyatovnikita1-rgb.github.io/folder-atlas/">
+  <link rel="alternate" hreflang="en" href="https://pyatovnikita1-rgb.github.io/folder-atlas/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://pyatovnikita1-rgb.github.io/folder-atlas/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Folder Atlas">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://pyatovnikita1-rgb.github.io/folder-atlas/">
+  <meta property="og:title" content="Folder Atlas — анализатор диска Mac и поиск больших файлов">
+  <meta property="og:description" content="Найдите, что занимает место на Mac: большие файлы и папки в дереве и на карте. Локальный анализ метаданных и разбор с Codex, без автоматического удаления.">
+  <meta property="og:image" content="https://pyatovnikita1-rgb.github.io/folder-atlas/assets/overview.png">
+  <meta data-i18n="shareImageAlt" data-i18n-attr="content" property="og:image:alt" content="Folder Atlas: карта папок и разбор занятого места на демонстрационных данных">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Folder Atlas — анализатор диска Mac и поиск больших файлов">
+  <meta name="twitter:description" content="Найдите большие файлы и папки на Mac с помощью дерева и карты диска. Данные анализируются локально; удаление остаётся вашим решением.">
+  <meta name="twitter:image" content="https://pyatovnikita1-rgb.github.io/folder-atlas/assets/overview.png">
+  <script type="application/ld+json" id="site-schema">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pyatovnikita1-rgb.github.io/folder-atlas/#website",
+      "url": "https://pyatovnikita1-rgb.github.io/folder-atlas/",
+      "name": "Folder Atlas",
+      "inLanguage": [
+        "ru",
+        "en"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://pyatovnikita1-rgb.github.io/folder-atlas/#software",
+      "url": "https://pyatovnikita1-rgb.github.io/folder-atlas/",
+      "name": "Folder Atlas",
+      "description": "На Mac заканчивается место? Folder Atlas — локальный анализатор диска macOS: найдите большие файлы и папки на карте, откройте их в Finder и разберите результат с Codex. Без автоматического удаления.",
+      "inLanguage": "ru",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 13 or later",
+      "softwareRequirements": "Mac with Apple Silicon",
+      "softwareVersion": "0.3.9",
+      "downloadUrl": "https://github.com/pyatovnikita1-rgb/folder-atlas/releases/download/v0.3.9/Folder-Atlas-0.3.9-macOS-arm64.zip",
+      "image": "https://pyatovnikita1-rgb.github.io/folder-atlas/assets/overview.png"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pyatovnikita1-rgb.github.io/folder-atlas/#webpage",
+      "url": "https://pyatovnikita1-rgb.github.io/folder-atlas/",
+      "name": "Folder Atlas — анализатор диска Mac и поиск больших файлов",
+      "description": "На Mac заканчивается место? Folder Atlas — локальный анализатор диска macOS: найдите большие файлы и папки на карте, откройте их в Finder и разберите результат с Codex. Без автоматического удаления.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://pyatovnikita1-rgb.github.io/folder-atlas/#website"
+      },
+      "about": {
+        "@id": "https://pyatovnikita1-rgb.github.io/folder-atlas/#software"
+      }
+    }
+  ]
+}
+  </script>
   <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
   <link rel="preload" href="assets/fonts/preview/PT_Serif-Web-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261116-language">
-  <script src="app.js?v=20261122-release-039" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261205-discovery">
+  <script src="app.js?v=20261205-discovery" defer></script>
   <script src="font-preview.js?v=20261116-language" defer></script>
 </head>
 <body id="top">
@@ -26,9 +88,9 @@
         <a href="#roadmap" data-i18n="navPlans">Планы</a>
         <a href="#questions" data-i18n="navQuestions">Вопросы</a>
       </nav>
-      <div class="language-switch" role="group" data-i18n="languageLabel" data-i18n-attr="aria-label" aria-label="Язык страницы" hidden>
-        <button type="button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="true">RU</button>
-        <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <div class="language-switch" role="group" data-i18n="languageLabel" data-i18n-attr="aria-label" aria-label="Язык страницы">
+        <a href="./" data-language="ru" lang="ru" hreflang="ru" aria-label="Русский" aria-current="page">RU</a>
+        <a href="en.html" data-language="en" lang="en" hreflang="en" aria-label="English">EN</a>
       </div>
       </div>
     </header>
@@ -37,9 +99,9 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <h1 id="hero-title" data-i18n="heroTitle">Поймите, чем занят диск вашего Mac</h1>
-          <p class="hero-description" data-i18n="heroDescription">Найдите большие папки и файлы на карте. Спросите Codex, что можно очистить.</p>
+          <p class="hero-description" data-i18n="heroDescription">Folder Atlas — локальный анализатор диска macOS. Найдите большие папки и файлы на карте и разберите результат с Codex.</p>
           <div class="download-group">
-            <a class="button button-primary" href="https://github.com/pyatovnikita1-rgb/folder-atlas/releases/download/v0.3.9/Folder-Atlas-0.3.9-macOS-arm64.zip" download data-i18n="download">Скачать для macOS</a>
+            <a class="button button-primary" href="https://github.com/pyatovnikita1-rgb/folder-atlas/releases/download/v0.3.9/Folder-Atlas-0.3.9-macOS-arm64.zip" download data-download data-i18n="download">Скачать для macOS</a>
             <p class="platform"><span class="laptop" aria-hidden="true"></span><span data-i18n="platform">Для Mac с Apple Silicon</span></p>
             <p class="download-detail" data-i18n="version">Версия 0.3.9 · ZIP</p>
 
@@ -57,6 +119,19 @@
             <figcaption><span><span data-i18n="overviewCaption">Разбор диска с Codex</span> <span class="media-duration" data-i18n="overviewDuration">· 30 секунд</span></span><span class="silent-label" data-i18n="silent">Без звука</span></figcaption>
           </figure>
           <p class="media-note" id="overview-description" data-i18n="overviewDescription">Нажмите «Разобрать с Codex» и отправьте готовый запрос. В ролике Codex находит две версии установщика и уточняет, какую сохранить.</p>
+        </div>
+      </section>
+
+      <section class="use-cases" aria-labelledby="use-cases-title">
+        <div class="use-cases-intro">
+          <p class="eyebrow" data-i18n="taskEyebrow">Когда мало свободного места</p>
+          <h2 id="use-cases-title" data-i18n="taskTitle">Найдите, что занимает место на Mac</h2>
+          <p data-i18n="taskDescription">Просканируйте встроенный диск или выбранную папку по своей команде. Folder Atlas покажет размеры в дереве и на карте — от большой папки до отдельного файла.</p>
+        </div>
+        <div class="use-cases-grid">
+          <article><h3 data-i18n="taskFindTitle">Найти большие файлы и папки</h3><p data-i18n="taskFindCopy">Начните с крупных областей на карте, раскройте вложенные папки и посмотрите, какие объекты занимают место.</p></article>
+          <article><h3 data-i18n="taskKeepTitle">Решить, что оставить</h3><p data-i18n="taskKeepCopy">Откройте найденный объект в Finder и проверьте, для чего он нужен. Folder Atlas не читает содержимое файлов и ничего не удаляет.</p></article>
+          <article><h3 data-i18n="taskReviewTitle">Разобраться вместе с Codex</h3><p data-i18n="taskReviewCopy">Подключите Codex через локальный MCP, чтобы обсудить размеры и назначение папок. Агент получает запрошенные имена, пути и метаданные.</p></article>
         </div>
       </section>
 
@@ -142,7 +217,7 @@
         <div class="folder-cluster cluster-footer" aria-hidden="true"><span></span><span></span><span></span></div>
         <h2 id="cta-title" data-i18n="ctaTitle">Работает локально на вашем Mac.</h2>
         <div class="download-group">
-          <a class="button button-primary" href="https://github.com/pyatovnikita1-rgb/folder-atlas/releases/download/v0.3.9/Folder-Atlas-0.3.9-macOS-arm64.zip" download data-i18n="download">Скачать для macOS</a>
+          <a class="button button-primary" href="https://github.com/pyatovnikita1-rgb/folder-atlas/releases/download/v0.3.9/Folder-Atlas-0.3.9-macOS-arm64.zip" download data-download data-i18n="download">Скачать для macOS</a>
           <p class="platform"><span class="laptop" aria-hidden="true"></span><span data-i18n="platform">Для Mac с Apple Silicon</span></p>
             <p class="download-detail" data-i18n="version">Версия 0.3.9 · ZIP</p>
 

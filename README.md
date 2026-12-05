@@ -2,7 +2,9 @@
 
 Folder Atlas показывает на карте, чем занят диск Mac. Кнопка «Разобрать с Codex» открывает чат с готовым запросом о том, что можно очистить.
 
-- [Сайт](https://pyatovnikita1-rgb.github.io/folder-atlas/)
+- [Сайт на русском](https://pyatovnikita1-rgb.github.io/folder-atlas/)
+- [English: Mac disk space analyzer](https://pyatovnikita1-rgb.github.io/folder-atlas/en.html)
+- [Sitemap](https://pyatovnikita1-rgb.github.io/folder-atlas/sitemap.xml)
 - [Предварительный выпуск 0.3.9](https://github.com/pyatovnikita1-rgb/folder-atlas/releases/tag/v0.3.9)
 
 Этот репозиторий содержит только опубликованный лендинг и готовые бинарные выпуски.
